@@ -1,0 +1,18 @@
+# Camel route design
+
+* Create a file named demo.camel.yaml
+* Open the file
+* Click on Add a step, for instance pick Timer
+* Select the step and provide a `Timer name` in Config panel
+* Click on the + button to add another step, for instance a `log`. You can pick the EIP or the Camel component.
+* Select the log step to configure the `Message` in the Config panel
+* Save
+
+# Run
+
+The run is delegated to other extensions so that it can be adapted to your specific use case (Camel JBang, Maven, Camel K). To get started with simple routes, they can be launched with Camel Jbang:
+
+* Install VS Code Debug Adapter for Camel
+* Open the file with Kaoto editor
+* From command palette `Ctrl+Shift+P`, call `Start Camel application with JBang and Debug`
+* The terminal will open with the running Camel route. It can take several seconds the first time as Camel JBang will initialize.
