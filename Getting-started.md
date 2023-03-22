@@ -16,3 +16,7 @@ The run is delegated to other extensions so that it can be adapted to your speci
 * Open the file with Kaoto editor
 * From command palette `Ctrl+Shift+P`, call `Start Camel application with JBang and Debug`
 * The terminal will open with the running Camel route. It can take several seconds the first time as Camel JBang will initialize.
+
+# Going further
+
+It is recommended to install the [VS Code Extension pack for Camel](https://marketplace.visualstudio.com/items?itemName=redhat.apache-camel-extension-pack). It will provide a set of tools to manage, edit, run, debug and deploy in various contexts.
