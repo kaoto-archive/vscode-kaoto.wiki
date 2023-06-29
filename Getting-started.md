@@ -1,3 +1,5 @@
+You can watch this [video](https://www.youtube.com/watch?v=fWovZfyN54k&list=PLU-T8l-XOWOPjrXPojx2WDSegigcNzKs4&index=1&t=1s&pp=gAQBiAQB) for the getting started experience or read this wiki.
+
 # Camel route design
 
 * Create a file named demo.camel.yaml
@@ -14,7 +16,7 @@ The run is delegated to other extensions so that it can be adapted to your speci
 
 * Install VS Code Debug Adapter for Camel
 * Open the file with Kaoto editor
-* From command palette `Ctrl+Shift+P`, call `Start Camel application with JBang and Debug`
+* Click on `Start` button in editor quick action menu at the top right of the editor or from command palette `Ctrl+Shift+P`, call `Start Camel application with JBang and Debug`
 * The terminal will open with the running Camel route. It can take several seconds the first time as Camel JBang will initialize.
 
 # Going further
