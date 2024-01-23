@@ -2,6 +2,17 @@ You can watch this [video](https://www.youtube.com/watch?v=fWovZfyN54k&list=PLU-
 
 # Camel route design
 
+## From 0.11
+
+* Create a file named demo.camel.yaml
+* Open the file
+* Click on `New`
+* Select a node to change properties of the components
+* Click on the 3 dots button below steps to Add/Replace/Remove nodes
+* Save
+
+## Up to 0.10
+
 * Create a file named demo.camel.yaml
 * Open the file
 * Click on Add a step, for instance pick Timer
